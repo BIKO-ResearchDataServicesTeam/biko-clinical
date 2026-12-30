@@ -1,0 +1,7 @@
+﻿r_name,find_name,folder,keep_rows,place,description,source
+PERSON.csv,PERSON.csv,,,pc,참여자 기본정보,1.일반/PERSON.csv
+VISIT_OCCURRENCE.csv,VISIT_OCCURRENCE.csv,,,pc,첫 건강검진일과 방문 ID,1.일반/VISIT_OCCURRENCE.csv
+OBSERVATION_PERIOD.csv,OBSERVATION_PERIOD.csv,,,pc,관찰기간 시작일과 종료일,1.일반/OBSERVATION_PERIOD.csv
+OBSERVATION.csv,OBSERVATION.csv,,,pc,시나리오 1의 문진 응답과 검진값,1.일반/OBSERVATION.csv
+MEASUREMENT.csv,MEASUREMENT.csv,,,pc,신체계측과 검진 검사값,1.일반/MEASUREMENT.csv
+CONDITION_OCCURRENCE.csv,CONDITION_OCCURRENCE.csv,,,pc,첫 건강검진 방문의 진단 기록,1.일반/CONDITION_OCCURRENCE.csv
